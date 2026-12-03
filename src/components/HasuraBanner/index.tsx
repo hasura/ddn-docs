@@ -9,7 +9,7 @@ const HasuraBanner = () => {
   return (
     <Link
       className={styles['remove-text-decoration']}
-      href="https://hasura.io/docs/3.0/quickstart?pg=docs&plcmt=pre-footer&cta=connect-your-own-data-source&tech=default"
+      href="https://hasura.io/hasura-ddn-contact-us"
       id="banner-button"
     >
       <div className={styles['hasura-wrapper']}>
@@ -30,7 +30,7 @@ const HasuraBanner = () => {
             </li>
           </ul>
           <div className={styles['try-hasura-div']}>
-            Try Hasura DDN Today for Free
+            Contact Us About Hasura DDN
             <div className={styles['arrow']}>
               <ArrowRight />
             </div>
